@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap');
+
+body {
+    background: #f4f2f2;
+    font-family: 'DM Sans', sans-serif;
+    margin: 40px;
+}
+
+.grid {
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.box {
+    border-radius: 20px;
+    padding: 30px;
+    font-family: 'DM Sans', sans-serif; 
+}
+
+.box1, .box5 { background: #7650dc; color: #fff; }
+.box3, .box8 { background: #ffcb6b; }
+.box7 { background: #f9eee1; }
+.box4 { background: #dacffc; }
+.box2, .box6 { background: #fff; }
+
+.yellow { color: #ffcb6b; }
+.purple { color: #7650dc; }
+
+.box img {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.stars {
+    width: 10px;
+    /*grrrrr*/
+}
+.tall {
+    height: 230px;
+    width: auto;
+}
+
+.box1 { grid-column: 2 / span 2; grid-row: 1 / span 2; }
+.box2 { grid-column: 2; grid-row: 3 / span 2; }
+.box3 { grid-column: 3; grid-row: 3 / span 2; }
+.box4 { grid-column: 4; grid-row: 1 / span 4; }
+.box5 { grid-column: 3 / span 2; grid-row: 5 / span 2; }
+.box6 { grid-column: 2; grid-row: 5 / span 2; }
+.box7 { grid-column: 1; grid-row: 1 / span 3; }
+.box8 { grid-column: 1; grid-row: 4 / span 3; }
+
+/*took inyias advice and she used ai on this part but ik 
+that it makes hte website responsive to mobile design/zooming*/
+@media (max-width: 850px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .box {
+        grid-column: 1 !important;
+        grid-row: auto !important;
+    }
+
+    body {
+        margin: 20px;
+    }
+}
